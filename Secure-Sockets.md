@@ -1,2 +1,3 @@
 - https://github.com/mafintosh/peer-network
+  - waiting on -> https://github.com/mafintosh/hyperdht/tree/v2
 - https://github.com/auditdrivencrypto/secret-handshake
